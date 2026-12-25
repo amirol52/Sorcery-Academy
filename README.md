@@ -8,7 +8,25 @@ The **Guided vs AI** mode lets you explore a decision twice. After the AI takes 
 
 **Current version** · [1.9.8 release notes](RELEASE_NOTES.md) · Android 8.0 or later · Targets Android 16
 
-![Landscape home screen with both players’ decks, tutorial options and duel controls](docs/home-landscape.png)
+## Screenshots
+
+### Home
+
+Choose decks for both players, start a tutorial or jump into a duel.
+
+![Sorcery Academy home screen with deck selection and duel controls](docs/home-landscape.png)
+
+### Battlefield
+
+Follow the highlighted move in a guided duel against the AI. The board, your hand and the coach’s instructions share one landscape screen.
+
+![Guided duel showing the battlefield, cards in hand and turn instructions](docs/battlefield.png)
+
+### Card library
+
+Search 1,166 cards on the left while editing a copy of the Frost Mage deck on the right. Switch to **Collection** to change its reserve cards.
+
+![Deck Workshop with the searchable card list beside a Frost Mage deck](docs/card-library.png)
 
 ## Features
 
