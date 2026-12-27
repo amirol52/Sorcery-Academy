@@ -1,24 +1,19 @@
-# Sorcery Academy v2.0.8
+# Sorcery Academy v2.0.9
 
-Released 27 December 2026 · Android 8.0 and later · Targets Android 16
+## Home screen
 
-## What changed
+The original blue Sorcery logo with red Academy lettering is back at the top of the home screen. It scales with the screen orientation and loads from the app’s bundled artwork, including when offline. The version number remains visible alongside it.
 
-The app name now reads **Sorcery Academy** in the Android launcher, home screen, Deck Workshop, online room and shared invitations. The README, home screenshot, download names and source instructions use the same spelling. Gameplay, saved deck formats, room links, animations and audio controls are unchanged.
+## Installing the update
 
-## Install or update
+Download [Sorcery-Academy-2.0.9-public.apk](https://github.com/amirol52/Sorcery-Academy/releases/download/v2.0.9/Sorcery-Academy-2.0.9-public.apk) for Android 8.0 or newer. This build targets Android 16. Install directly over v2.0.8 to retain local decks and settings. The signing certificate and package ID are unchanged.
 
-Download [Sorcery-Academy-2.0.8-public.apk](https://github.com/amirol52/Sorcery-Academy/releases/download/v2.0.8/Sorcery-Academy-2.0.8-public.apk) and open it on your Android device. If you have v2.0.7, install over it to keep your local data. The package ID and signing certificate are unchanged. The older v1.9.8 app has separate storage.
+The public edition includes *Dusk at the Table*. No gameplay, deck or audio rules changed in this release.
 
-The public edition includes *Dusk at the Table*. Tap the music note to select a local track or adjust music and sound effects separately.
+## Source and checks
 
-## Source and verification
+The [complete source ZIP](https://github.com/amirol52/Sorcery-Academy/releases/download/v2.0.9/Sorcery-Academy-2.0.9-public-source.zip) includes the Apktool project, home screenshot and build instructions. The automatic GitHub source archive includes the repository’s assembly script.
 
-Download the [complete public source ZIP](https://github.com/amirol52/Sorcery-Academy/releases/download/v2.0.8/Sorcery-Academy-2.0.8-public-source.zip) for the Apktool project and build instructions.
+APK signatures were verified. Chromium checks covered the logo in portrait and landscape, music startup and opening a duel. Physical Android 16 device testing remains pending.
 
-The APK signature was verified. Chromium checks covered the home screen, music startup and opening a duel. Physical Android 16 devices and internet multiplayer were not tested for this release.
-
-## Previous versions
-
-- [v2.0.7](https://github.com/amirol52/Sorcery-Academy/releases/tag/v2.0.7) introduced the Academy branding for the touchscreen edition, with online rooms in beta and synchronized audiovisual effects.
-- [v1.9.8](https://github.com/amirol52/Sorcery-Academy/releases/tag/v1.9.8) includes guided AI duels and custom deck building.
+[Previous release · v2.0.8](https://github.com/amirol52/Sorcery-Academy/releases/tag/v2.0.8)

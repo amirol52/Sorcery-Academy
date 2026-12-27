@@ -1,12 +1,12 @@
-# Sorcery Academy
+<p align="center"><img src="assets/web/academy.png" alt="Sorcery Academy" width="320"></p>
 
-[Download Android APK](https://github.com/amirol52/Sorcery-Academy/releases/download/v2.0.8/Sorcery-Academy-2.0.8-public.apk) · [Full 2.0.8 source](https://github.com/amirol52/Sorcery-Academy/releases/download/v2.0.8/Sorcery-Academy-2.0.8-public-source.zip)
+[Download Android APK](https://github.com/amirol52/Sorcery-Academy/releases/download/v2.0.9/Sorcery-Academy-2.0.9-public.apk) · [Full 2.0.9 source](https://github.com/amirol52/Sorcery-Academy/releases/download/v2.0.9/Sorcery-Academy-2.0.9-public-source.zip)
 
 **An unofficial Android practice app for Sorcery: Contested Realm.** Learn the game in short lessons, play offline against the AI, or test a deck against a friend on the same device.
 
 The **Guided vs AI** mode lets you explore a decision twice. After the AI takes its turn, go back to one of your moves, try a different play, and see how the opponent responds.
 
-**Current version** · [2.0.8 release notes](RELEASE_NOTES.md) · Android 8.0 or later · Targets Android 16
+**Current version** · [2.0.9 release notes](RELEASE_NOTES.md) · Android 8.0 or later · Targets Android 16
 
 ## Screenshots
 
@@ -14,7 +14,7 @@ The **Guided vs AI** mode lets you explore a decision twice. After the AI takes 
 
 Choose decks for both players, start a tutorial or jump into a duel.
 
-![Sorcery Academy home screen with deck selection and duel controls](home-208.png)
+![Sorcery Academy home screen with deck selection and duel controls](home-209.png)
 
 ### Battlefield
 
@@ -42,12 +42,12 @@ Search 1,166 cards on the left while editing a copy of the Frost Mage deck on th
 
 ## Install or update
 
-1. Open **Releases** on this repository and choose **v2.0.8**.
-2. Under **Assets**, download `Sorcery-Academy-2.0.8-public.apk` to your Android device.
+1. Open **Releases** on this repository and choose **v2.0.9**.
+2. Under **Assets**, download `Sorcery-Academy-2.0.9-public.apk` to your Android device.
 3. Open the APK and follow Android’s installation prompts. If prompted, allow the browser or file manager you used to install this APK.
 4. Launch **Sorcery Academy** using the hooded mage icon.
 
-Users of Sorcery Touch Music v2.0.3–2.0.7 with matching signatures can update in place. Older packages use separate storage. Keep your earlier installation to preserve its saves.
+Users of Sorcery Touch Music v2.0.3–2.0.8 with matching signatures can update in place. Older packages use separate storage. Keep your earlier installation to preserve its saves.
 
 The card catalog, artwork and built-in decks are included. You can start a duel offline without importing a JSON file.
 
@@ -107,7 +107,7 @@ You can save unfinished decks as drafts. Once a deck meets its requirements, it 
 
 ## Build from source
 
-Download the full public source ZIP under Releases and follow its README, or run `python3 prepare208.py` from this checkout to combine `academy-208-changes.zip` with the existing artwork in `assets/web`. Build the resulting `build208/app` directory using Apktool 2.9.3, then align and sign with Android SDK Build Tools. The original root Java project, BUILD.md and tests refer to version 1.9.8.
+Download the full public source ZIP under Releases and follow its README, or run `python3 prepare209.py` from this checkout to combine `academy-209-changes.zip` with the existing artwork in `assets/web`. Build the resulting `build209/app` directory using Apktool 2.9.3, then align and sign with Android SDK Build Tools. The original root Java project, BUILD.md and tests refer to version 1.9.8.
 
 ## Report a problem
 
